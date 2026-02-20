@@ -1,0 +1,25 @@
+:root {
+  --bg: #0d0f14;
+  --surface: #13161e;
+  --surface2: #1a1e29;
+  --border: #252a38;
+  --accent: #4fffb0;
+  --accent2: #00c4ff;
+  --text: #e8eaf2;
+  --muted: #6b7394;
+  --low: #4fffb0;
+  --moderate: #ffd166;
+  --serious: #ff9f43;
+  --critical: #ff5f5f;
+  --noinfo: #8b92b3;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+  line-height: 1.6;
+}
